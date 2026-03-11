@@ -1,0 +1,100 @@
+
+frontend/
+│
+├── public/
+│   ├── logo.png
+│   └── favicon.ico
+│
+├── src/
+│   │
+│   ├── api/
+│   │   ├── axios.js
+│   │   ├── authApi.js
+│   │   ├── podcastApi.js
+│   │   └── adminApi.js
+│   │
+│   ├── assets/
+│   │   ├── images/
+│   │   ├── icons/
+│   │   └── videos/
+│   │
+│   ├── components/
+│   │   ├── common/
+│   │   │   ├── Button.jsx
+│   │   │   ├── Input.jsx
+│   │   │   ├── Loader.jsx
+│   │   │   └── Modal.jsx
+│   │   │
+│   │   ├── layout/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── Sidebar.jsx
+│   │   │   └── MainLayout.jsx
+│   │   │
+│   │   ├── podcast/
+│   │   │   ├── PodcastCard.jsx
+│   │   │   ├── PodcastList.jsx
+│   │   │   ├── PodcastPlayer.jsx
+│   │   │   ├── PodcastForm.jsx
+│   │   │   └── PodcastDescription.jsx
+│   │   │
+│   │   ├── admin/
+│   │   │   ├── AdminSidebar.jsx
+│   │   │   ├── AdminHeader.jsx
+│   │   │   └── PodcastTable.jsx
+│   │   │
+│   │   └── protected/
+│   │       ├── ProtectedRoute.jsx
+│   │       └── AdminRoute.jsx
+│   │
+│   ├── context/
+│   │   └── AuthContext.jsx
+│   │
+│   ├── hooks/
+│   │   ├── useAuth.js
+│   │   └── useFetch.js
+│   │
+│   ├── pages/
+│   │   ├── public/
+│   │   │   ├── Home.jsx
+│   │   │   ├── Login.jsx
+│   │   │   ├── Signup.jsx
+│   │   │   ├── AllPodcasts.jsx
+│   │   │   ├── PodcastDetails.jsx
+│   │   │   └── NotFound.jsx
+│   │   │
+│   │   ├── user/
+│   │   │   ├── MyChannel.jsx
+│   │   │   ├── UploadPodcast.jsx
+│   │   │   ├── EditPodcast.jsx
+│   │   │   └── MyPodcasts.jsx
+│   │   │
+│   │   └── admin/
+│   │       ├── AdminDashboard.jsx
+│   │       ├── ManageUsers.jsx
+│   │       └── ManagePodcasts.jsx
+│   │
+│   ├── routes/
+│   │   └── AppRoutes.jsx
+│   │
+│   ├── styles/
+│   │   ├── global.css
+│   │   ├── variables.css
+│   │   ├── navbar.css
+│   │   ├── podcast.css
+│   │   ├── form.css
+│   │   └── admin.css
+│   │
+│   ├── utils/
+│   │   ├── getToken.js
+│   │   ├── formatDate.js
+│   │   └── truncateText.js
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── .env
+├── .gitignore
+├── package.json
+└── README.md
+can you give me a full frontend code sttructure ways 
